@@ -142,6 +142,12 @@ jq '.containerVersion.tag[] | {name: .name}' new-container.json | sort > new-tag
 diff old-tags.txt new-tags.txt
 ```
 
+### TagManifest
+
+**URL**: [tagmanifest.com](https://tagmanifest.com/tool/) | **Free**
+
+A free audit for GTM containers. Enter a site URL or upload a container export and get a health score, a grade and findings with fixes across 92 checks in 10 categories, including consent, GA4, ads and leftover code such as Universal Analytics tags. A URL scan also checks the live page for a consent banner tool and tracking scripts outside GTM. The same container checks are available as a free REST API and a remote MCP server ([developer.tagmanifest.com](https://developer.tagmanifest.com/)).
+
 ### owntag/gtm-cli
 
 **URL**: [github.com/owntag/gtm-cli](https://github.com/owntag/gtm-cli) | **Free, open source**
